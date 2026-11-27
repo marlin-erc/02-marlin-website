@@ -3,7 +3,7 @@
 # Hugo Documentation: https://gohugo.io/getting-started/configuration/
 
 title: ''
-baseURL: 'https://example.com/'
+baseURL: "https://annabatayo.github.io/marlin/"
 
 ############################
 ## LANGUAGE
