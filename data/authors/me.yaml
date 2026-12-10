@@ -2,19 +2,15 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Your Name
-role: ''
+  display: Anna Lou Abatayo
+role: Associate Professor
 bio: ''
 
 affiliations:
-  - name: ''
-    url: ''
+  - name: Wageningen University & Research
+    url: https://www.wur.nl/en.htm
 
 links:
-  - icon: at-symbol
-    url: mailto:hello@example.com
-    label: Email
-  - icon: brands/github
-    url: https://github.com/
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/
+  - icon: globe-alt
+    url: https://annabatayo.com
+    label: Website

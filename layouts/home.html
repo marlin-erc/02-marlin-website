@@ -1,0 +1,124 @@
+{{ define "main" }}
+{{ $p := .Params }}
+<div class="ch">
+
+  {{/* ───────────── HERO ───────────── */}}
+  {{ with $p.hero }}
+  <section class="ch-hero" style="background-image:url('{{ .image | relURL }}')">
+    <div class="ch-hero__inner">
+      {{ with .eyebrow }}<p class="ch-eyebrow">{{ . }}</p>{{ end }}
+      <h1 class="ch-hero__title">{{ site.Params.project.name }}</h1>
+      {{ with .subtitle }}<p class="ch-hero__subtitle">{{ . | markdownify }}</p>{{ end }}
+      {{ with .text }}<p class="ch-hero__text">{{ . | markdownify }}</p>{{ end }}
+      {{ with .buttons }}
+      <div class="ch-actions">
+        {{ range $i, $b := . }}
+        <a class="ch-btn {{ if gt $i 0 }}ch-btn--ghost{{ end }}" href="{{ $b.url | relURL }}">{{ $b.label }}</a>
+        {{ end }}
+      </div>
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* ───────────── QUESTION ───────────── */}}
+  {{ with $p.question }}
+  <section class="ch-section">
+    <div class="ch-wrap ch-split">
+      <div>
+        <p class="ch-kicker">{{ .kicker }}</p>
+        <h2 class="ch-h2 ch-h2--large">{{ .title }}</h2>
+      </div>
+      <div class="ch-prose">{{ .text | markdownify }}</div>
+    </div>
+    {{ with .facts }}
+    <div class="ch-wrap">
+      <dl class="ch-facts">
+        {{ range . }}
+        <div class="ch-fact"><dt>{{ .value }}</dt><dd>{{ .label }}</dd></div>
+        {{ end }}
+      </dl>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{/* ───────────── PATHWAYS ───────────── */}}
+  {{ with $p.pathways }}
+  <section class="ch-section ch-section--tint">
+    <div class="ch-wrap">
+      <p class="ch-kicker">{{ .kicker }}</p>
+      <h2 class="ch-h2">{{ .title }}</h2>
+      <div class="ch-grid ch-grid--2">
+        {{ range .items }}
+        <article class="ch-card">
+          <span class="ch-card__num">Pathway {{ .number }}</span>
+          <h3 class="ch-h3">{{ .title }}</h3>
+          <p>{{ .text | markdownify }}</p>
+        </article>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* ───────────── WORK PACKAGES ───────────── */}}
+  {{ with $p.work }}
+  <section class="ch-section">
+    <div class="ch-wrap">
+      <p class="ch-kicker">{{ .kicker }}</p>
+      <h2 class="ch-h2">{{ .title }}</h2>
+      {{ with .text }}<p class="ch-lead">{{ . | markdownify }}</p>{{ end }}
+      <ol class="ch-wp">
+        {{ range .items }}
+        <li class="ch-wp__item">
+          <span class="ch-wp__id">{{ .id }}</span>
+          <div>
+            <h3 class="ch-h3">{{ .title }}</h3>
+            <p>{{ .text | markdownify }}</p>
+          </div>
+        </li>
+        {{ end }}
+      </ol>
+      <p><a class="ch-link" href="{{ "research/" | relURL }}">Read more about the research →</a></p>
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* ───────────── PLACE ───────────── */}}
+  {{ with $p.place }}
+  <section class="ch-place" style="background-image:url('{{ .image | relURL }}')">
+    <div class="ch-wrap">
+      <p class="ch-kicker">{{ .kicker }}</p>
+      <h2 class="ch-h2">{{ .title }}</h2>
+      <div class="ch-grid ch-grid--2">
+        {{ range .items }}
+        <div class="ch-place__item">
+          <h3 class="ch-h3">{{ .title }}</h3>
+          <p>{{ .text | markdownify }}</p>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{/* ───────────── TEAM ───────────── */}}
+  {{ with $p.team }}
+  <section class="ch-section">
+    <div class="ch-wrap ch-split">
+      <div>
+        <p class="ch-kicker">{{ .kicker }}</p>
+        <h2 class="ch-h2">{{ .title }}</h2>
+      </div>
+      <div class="ch-prose">
+        <p>{{ .text | markdownify }}</p>
+        {{ with .button }}<p><a class="ch-btn" href="{{ .url | relURL }}">{{ .label }}</a></p>{{ end }}
+      </div>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ partial "marlin/partners.html" . }}
+</div>
+{{ end }}

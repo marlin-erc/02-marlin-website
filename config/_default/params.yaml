@@ -10,11 +10,11 @@ hugoblox:
   # IDENTITY
   # ────────────────────────────────────────────────────────────────────────────
   identity:
-    name: "HugoBlox Starter"
-    organization: ""
-    type: person # person | organization | local_business
-    tagline: ""
-    description: ""
+    name: "MARLIN"
+    organization: "Wageningen University & Research"
+    type: organization # person | organization | local_business
+    tagline: "Winners and Losers of Marine Conservation in the Coral Triangle"
+    description: "MARLIN is a research project at Wageningen University & Research on who gains and who loses when marine protected areas are established in Indonesia and the Philippines."
     social:
       twitter: ""
 
@@ -22,7 +22,7 @@ hugoblox:
   # THEME
   # ────────────────────────────────────────────────────────────────────────────
   theme:
-    mode: system # light | dark | system
+    mode: light # light | dark | system
     pack: "default"
     colors:
       primary: ""
@@ -52,7 +52,7 @@ hugoblox:
     sticky: true
     align: center # left | center | right
     search: false
-    theme_toggle: true
+    theme_toggle: false
 
   # ────────────────────────────────────────────────────────────────────────────
   # FOOTER
@@ -64,7 +64,7 @@ hugoblox:
   # COPYRIGHT
   # ────────────────────────────────────────────────────────────────────────────
   copyright:
-    notice: "© {year} {name}"
+    notice: "© {year} MARLIN · Wageningen University & Research · Anna Lou Abatayo"
 
   # ────────────────────────────────────────────────────────────────────────────
   # CONTENT
@@ -75,7 +75,7 @@ hugoblox:
     toc:
       enable: true
     reading_time:
-      enable: true
+      enable: false
 
   # ────────────────────────────────────────────────────────────────────────────
   # SEARCH
@@ -89,3 +89,16 @@ hugoblox:
   locale:
     date_format: "Jan 2, 2006"
     time_format: "3:04 PM"
+
+# ──────────────────────────────────────────────────────────────────────────────
+# PROJECT (used by the custom MARLIN templates and the {{< project >}} shortcode)
+# To rename the project, change `name` here and the `name` /
+# `title` fields above and in hugo.yaml — every page picks it up.
+# ──────────────────────────────────────────────────────────────────────────────
+project:
+  name: "MARLIN"
+  subtitle: "Winners and Losers of Marine Conservation in the Coral Triangle"
+  host: "Wageningen University & Research"
+  # Show the ERC funder acknowledgement and logo at the bottom of every page
+  # (text and logo are in layouts/_partials/marlin/funder.html).
+  show_funder: true

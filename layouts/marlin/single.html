@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="ch">
+  <header class="ch-pagehead" {{ with .Params.banner }}style="background-image:url('{{ . | relURL }}')"{{ end }}>
+    <div class="ch-wrap">
+      {{ with .Params.kicker }}<p class="ch-kicker">{{ . }}</p>{{ end }}
+      <h1 class="ch-pagehead__title">{{ .Title }}</h1>
+      {{ with .Params.summary }}<p class="ch-lead">{{ . | markdownify }}</p>{{ end }}
+    </div>
+  </header>
+  <section class="ch-section ch-section--page">
+    <div class="ch-wrap ch-prose ch-prose--page">
+      {{ .Content }}
+    </div>
+  </section>
+  {{ partial "marlin/partners.html" . }}
+</div>
+{{ end }}
