@@ -6,8 +6,6 @@ summary: An interdisciplinary team combining experimental and environmental econ
 banner: images/paper.jpg
 ---
 
-{{< project >}} is led by Anna Lou Abatayo, co-lead of the [EconSES](https://econses.nl) lab group at Wageningen University & Research.
-
 <div class="ch-people">
 <div class="ch-person">
 

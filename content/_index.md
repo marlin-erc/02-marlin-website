@@ -88,7 +88,7 @@ team:
   kicker: People
   title: An interdisciplinary team
   text: >-
-    MARLIN is led by Anna Lou Abatayo, co-lead of the [EconSES](https://econses.nl) lab group at Wageningen University & Research.
+    MARLIN is led by Anna Lou Abatayo, Associate Professor at the Environmental Economics and Natural Resources Group and co-lead of the [EconSES](https://econses.nl) lab group at Wageningen University & Research.
     She works with three PhD researchers, an international advisory
     committee, and field partner Innovations for Poverty Action.
   button:
