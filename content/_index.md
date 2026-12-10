@@ -31,13 +31,6 @@ question:
     of marine biodiversity and home to millions of people who rely on small-scale
     fisheries. Here, evidence on the social and economic effects of marine protection
     is still scarce, fragmented, and mostly correlational.
-  facts:
-    - value: "2"
-      label: "countries: Indonesia and the Philippines"
-    - value: "5"
-      label: interlinked work packages
-    - value: "5"
-      label: years of research
 
 pathways:
   kicker: How protection reaches people
@@ -97,7 +90,8 @@ team:
   text: >-
     MARLIN is led by Anna Lou Abatayo at Wageningen University & Research, with
     three PhD researchers, an international advisory committee, and field partner
-    Innovations for Poverty Action.
+    Innovations for Poverty Action. MARLIN is part of the
+    [EconSES](https://econses.nl) lab group.
   button:
     label: Meet the team
     url: /team/

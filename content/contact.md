@@ -6,7 +6,7 @@ summary: Interested in collaborating, sharing data, or hearing about results? We
 banner: images/paper.jpg
 ---
 
-{{< project >}} is based at the **Environmental Economics and Natural Resources Group**, Wageningen University & Research, the Netherlands.
+{{< project >}} is part of the **[EconSES](https://econses.nl)** lab group and is based at the **Environmental Economics and Natural Resources Group**, Wageningen University & Research, the Netherlands.
 
 For questions about the project, please contact the principal investigator, **Anna Lou Abatayo**, via [annabatayo.com](https://annabatayo.com).
 
