@@ -165,3 +165,7 @@ body { background: var(--ch-paper); }
 @media (min-width: 761px) and (max-width: 1150px) {
   .ch-hero__inner > * { max-width: 25rem; }
 }
+
+/* Links inside running text on the home page */
+.ch-prose a:not(.ch-btn), .ch-hero__text a, .ch-lead a { color: var(--ch-sea); text-decoration: underline; text-underline-offset: 3px; }
+.ch-prose a:not(.ch-btn):hover { color: var(--ch-ink); }

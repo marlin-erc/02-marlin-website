@@ -13,7 +13,7 @@
       {{ with .buttons }}
       <div class="ch-actions">
         {{ range $i, $b := . }}
-        <a class="ch-btn {{ if gt $i 0 }}ch-btn--ghost{{ end }}" href="{{ $b.url | relURL }}">{{ $b.label }}</a>
+        <a class="ch-btn {{ if gt $i 0 }}ch-btn--ghost{{ end }}" href="{{ strings.TrimPrefix "/" $b.url | relURL }}">{{ $b.label }}</a>
         {{ end }}
       </div>
       {{ end }}
@@ -113,7 +113,7 @@
       </div>
       <div class="ch-prose">
         <p>{{ .text | markdownify }}</p>
-        {{ with .button }}<p><a class="ch-btn" href="{{ .url | relURL }}">{{ .label }}</a></p>{{ end }}
+        {{ with .button }}<p><a class="ch-btn" href="{{ strings.TrimPrefix "/" .url | relURL }}">{{ .label }}</a></p>{{ end }}
       </div>
     </div>
   </section>
