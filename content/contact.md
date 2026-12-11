@@ -8,7 +8,7 @@ banner: images/paper.jpg
 
 {{< project >}} is led by Anna Lou Abatayo, Associate Professor at the Environmental Economics and Natural Resources Group and co-lead of the [EconSES](https://econses.nl) lab group at Wageningen University & Research.
 
-For questions about the project, please contact Anna via [annabatayo.com](https://annabatayo.com).
+For questions about the project, please contact Anna by email at [anna.abatayo@wur.nl](mailto:anna.abatayo@wur.nl).
 
 We are especially keen to hear from:
 

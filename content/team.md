@@ -15,7 +15,7 @@ banner: images/paper.jpg
 
 Associate Professor, Environmental Economics and Natural Resources Group, Wageningen University & Research. Anna works on environmental and experimental economics, causal inference and spatial analysis. She leads {{< project >}} and oversees its conceptual integration, experiment strategy and theoretical synthesis.
 
-[annabatayo.com](https://annabatayo.com) · [ORCID](https://orcid.org/0000-0002-2686-5075)
+[Personal website](https://annabatayo.com) · [ORCID](https://orcid.org/0000-0002-2686-5075)
 
 </div>
 <div class="ch-person">
@@ -53,6 +53,8 @@ Causal inference, impact evaluation and econometrics. Leads the integration of l
 
 Wageningen University & Research. Expert in socio-ecological systems; co-supervises the {{< project >}} PhD researchers.
 
+[Personal website](https://andriesrichter.com) · [ORCID](https://orcid.org/0000-0003-3423-4377)
+
 </div>
 <div class="ch-person">
 
@@ -61,6 +63,8 @@ Wageningen University & Research. Expert in socio-ecological systems; co-supervi
 <p class="ch-role">Advisory committee</p>
 
 Silliman University, Philippines.
+
+[Profile](https://suiems.wixsite.com/iems/apm)
 
 </div>
 <div class="ch-person">
@@ -71,6 +75,8 @@ Silliman University, Philippines.
 
 University of Hawaiʻi at Mānoa.
 
+[Personal website](https://lynham.github.io/) · [ORCID](https://orcid.org/0000-0002-5816-9648)
+
 </div>
 <div class="ch-person">
 
@@ -79,6 +85,8 @@ University of Hawaiʻi at Mānoa.
 <p class="ch-role">Advisory committee</p>
 
 Conservation Strategy Fund Indonesia.
+
+[Profile](https://www.conservation-strategy.org/profile/desta-pratama)
 
 </div>
 </div>
