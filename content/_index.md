@@ -23,7 +23,7 @@ question:
   title: Who wins and who loses when marine protected areas are established?
   text: |
     Governments have committed to protecting 30% of the planet's lands and oceans by 2030.
-    Protection can bring healthier reefs, recovering fish stocks and new tourism
+    Protection can bring healthier reefs, recovering fish stocks, and new tourism
     opportunities. Yet its costs often fall on the people whose livelihoods depend most
     directly on the sea.
 
@@ -42,13 +42,13 @@ pathways:
         Protected areas restrict access to fishing grounds, a short-run cost for fishers.
         If rules are respected, fish stocks recover and can spill over into nearby
         waters, raising catches over time. These gains are uneven, shaped by mobility,
-        gear, market access and dependence on nearshore fisheries.
+        gear, market access, and dependence on nearshore fisheries.
     - number: "2"
       title: Ecological improvement → tourism and alternative livelihoods
       text: >-
         Healthier reefs can attract tourism and create work in guiding, transport,
-        hospitality and conservation. These opportunities often go to households with
-        capital, skills or a good location, and can reshape who earns and who decides,
+        hospitality, and conservation. These opportunities often go to households with
+        capital, skills, or a good location, and can reshape who earns and who decides,
         including within households.
 
 work:
@@ -56,23 +56,23 @@ work:
   title: Five work packages
   text: >-
     MARLIN combines satellite data, field experiments, long-running household
-    surveys, causal inference and economic theory.
+    surveys, causal inference, and economic theory.
   items:
     - id: WP1
       title: Mapping conservation governance
-      text: A harmonized socio-ecological dataset linking protected-area boundaries, fishing effort, enforcement records, ecological indicators and household surveys.
+      text: A harmonized socio-ecological dataset linking protected-area boundaries, fishing effort, enforcement records, ecological indicators, and household surveys.
     - id: WP2
       title: Compliance measured from the sky
-      text: Satellite-based vessel detection to see when, where and by whom protected areas are entered, summarized in a satellite-based compliance index.
+      text: Satellite-based vessel detection to see when, where, and by whom protected areas are entered, summarized in a satellite-based compliance index.
     - id: WP3
       title: Compliance measured from the ground
-      text: A geofencing field trial, lab-in-the-field experiments and surveys in Western Visayas, Philippines, to understand why fishers comply or not.
+      text: A geofencing field trial, lab-in-the-field experiments, and surveys in Western Visayas, Philippines, to understand why fishers comply or not.
     - id: WP4
       title: Who gains and who loses
-      text: Short-, medium- and long-run effects of marine protection on income, livelihoods, tourism opportunities, social inclusion and well-being.
+      text: Short-, medium-, and long-run effects of marine protection on income, livelihoods, tourism opportunities, social inclusion, and well-being.
     - id: WP5
       title: A predictive framework of conservation governance
-      text: A unified model of how ecological recovery, enforcement and behavior combine to produce distributional outcomes.
+      text: A unified model of how ecological recovery, enforcement, and behavior combine to produce distributional outcomes.
 
 place:
   kicker: Where we work
